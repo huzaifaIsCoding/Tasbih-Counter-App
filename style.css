@@ -1,0 +1,63 @@
+*{
+    text-align: center;
+    margin: 0;
+    padding: 0;
+    font-family:  sans-serif, 'Segoe UI', Tahoma, Geneva, Verdana;
+    
+    
+}
+
+body{
+    background-image: url(Images/image1.png);
+}
+
+main{
+    display: flex;
+    justify-content: center;
+    height: 100vh;
+    align-items: center;
+}
+
+.container{
+    background-color: aquamarine;
+    padding: 1.5rem;
+    max-width: 50vw;
+    background-image: url(Images/image2.png);
+    border-radius: 20px;
+
+}
+
+#count-el{
+    font-size: 40px;
+    font-weight: bold;
+    margin: 20px 0px;
+}
+
+
+.btn{
+    width: 100%;
+    margin: 10px 0;
+    padding: 10px;
+    border: none;
+    border-radius: 10px;
+    color: white;
+    font-size: 15px;
+    font-weight: bold;
+}
+
+
+#history-el{
+    margin: 15px 0px;
+    font-weight: bold;
+    
+}
+
+#increment-el{
+    background-color: darkred;
+    
+}
+
+#save-el{
+    background-color: darkgreen;
+}
+
